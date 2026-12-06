@@ -189,7 +189,8 @@
     "/assets/migrated/yvr-operations-diagnostic-a540ccab.webp",
     "/assets/migrated/yvr_logo-60e26ce9.webp",
     "/assets/migrated/yvr_logo-ac396fa2.webp",
-    "/assets/migrated/yvr_logo-b151d963.webp"
+    "/assets/migrated/yvr_logo-b151d963.webp",
+    "/assets/team/alexander-nikolajevic.webp"
   ],
   "publicPaths": [
     "/al-qassim-and-hail-airports-privatization",
@@ -243,7 +244,6 @@
     "/peter-hoslin",
     "/privacy-policy",
     "/projects",
-    "/roderickwilcock",
     "/rwaa-certification",
     "/sacc-terminal-orat",
     "/safety-management-systems",
@@ -259,7 +259,8 @@
     "/vancouver-airport-operations",
     "/wayne-pearce",
     "/yann-le-page",
-    "/yvr-operations-diagnostic"
+    "/yvr-operations-diagnostic",
+    "/alexander-nikolajevic"
   ],
   "pages": [
     {
@@ -1808,6 +1809,26 @@
         {
           "type": "html",
           "html": "<h3>Roderick Wilcock</h3><p>Rod, based in UK, is the former Ground Operations Chief for Virgin Blue Aviation Group, Australia and he played a key role in the transformation of Virgin Australia. Rod was previously a key member of the British Airways ground operations senior management team responsible for the successful delivery of operations at London Heathrow Airport’s Terminal 5. Before that he held high profile operations management roles across British Airways businesses - managing heavily unionised operational workforces both in the air and on the ground. He was a member of several ‘start up’ executive teams including that of BA CityFlyer and BA European Operation Gatwick. Rod is an experienced operation executive with 30 years’ in managing aviation operations, transportation and logistics, customer service delivery and regulatory compliance. Rod has latterly been involved in Ground Operations and Customer Service performance and efficiency improvement projects in Dublin, Sri Lanka, London, and Paris.</p>"
+        }
+      ],
+      "public": false
+    },
+    {
+      "path": "/alexander-nikolajevic",
+      "title": "Alexander Nikolajevic",
+      "type": "page",
+      "status": "publish",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "author": "Pegasus Aviation Advisors",
+      "blocks": [
+        {
+          "type": "image",
+          "alt": "Alexander Nikolajevic, Senior Advisor at Pegasus Aviation Advisors.",
+          "src": "/assets/team/alexander-nikolajevic.webp"
+        },
+        {
+          "type": "html",
+          "html": "<h3>Alexander Nikolajevic</h3><p>Alexander, based in Serbia, offers over 25 years global experience in airport operations including passenger and cargo facilitation. Alexander has worked in a senior capacity in both Europe, the Middle East and the Pacific region. He has experience in operations, AVSEC, planning, HR and ORAT. As the Senior Facilitation Specialist in the Abu Dhabi Department of Transport, he was responsible for overseeing the operational readiness of T3 at AUH.</p><p>He recently provided Operations training for the ORAT team at JED, has undertaken an independent audit of ground handling, operations and management at Balkan airports and was Manager Projects &amp; Business Solutions for Qatar Airways as a member of the Senior Leadership team establish the Ground Services Hub Planning. He was, for two years, Airport Operations (Safety &amp; Security) specialist with EGIS team providing institutional support to Kiribati DCA for Bonriki and Cassidy airports. He is a certified ICAO Aviation Security - National Inspector and an IATA Air Service Developer.</p>"
         }
       ],
       "public": true

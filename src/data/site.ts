@@ -60,6 +60,11 @@ export const team = [
         path: "/bob-mckinley",
       },
       {
+        name: "Alexander Nikolajevic",
+        role: "Airport Operations & Facilitation",
+        path: "/alexander-nikolajevic",
+      },
+      {
         name: "Wayne Pearce",
         role: "Airline Strategy and Interface Management",
         path: "/wayne-pearce",
@@ -85,11 +90,6 @@ export const team = [
         name: "Geoffrey White",
         role: "Institutional Organisation & Management",
         path: "/geoffrey-white",
-      },
-      {
-        name: "Roderick Wilcock",
-        role: "Airport Ground Handling & Support Services",
-        path: "/roderickwilcock",
       },
     ],
   },
