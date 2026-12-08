@@ -24,7 +24,12 @@ import { withBase } from "../lib/paths";
     </div>
   </div>
   <div class="footer-bottom shell">
-    <p>©{new Date().getFullYear()} Pegasus Aviation Advisors BV</p>
+    <div class="footer-legal">
+      <p>©{new Date().getFullYear()} Pegasus Aviation Advisors BV</p>
+      <p class="footer-credit">
+        Website by <a href="https://coldfinch.eu" target="_blank" rel="noopener">Coldfinch</a>
+      </p>
+    </div>
     <nav aria-label="Footer navigation">
       <a href={withBase("/airport-digital-architecture/")}>Digital Airport Advisory</a>
       <a href={withBase("/team/")}>Team</a>

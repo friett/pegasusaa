@@ -1191,6 +1191,12 @@ h3 {
   font-size: 0.75rem;
 }
 
+.footer-legal {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
 .footer-bottom p {
   margin: 0;
 }
